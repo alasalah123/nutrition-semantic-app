@@ -1,0 +1,369 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.w3.org/2002/07/owl"
+     xmlns:ns="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <Ontology/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#containsNutrient -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#containsNutrient">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Nutrient"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#eats -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#eats">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#followsDiet -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#followsDiet">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diet"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasHealthCondition -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasHealthCondition">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#HealthCondition"/>
+    </ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#recommendedFor -->
+
+    <ObjectProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#recommendedFor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diet"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#HealthCondition"/>
+    </ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasAge -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasAge">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasBMI -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasBMI">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasCalories -->
+
+    <DatatypeProperty rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#hasCalories">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#BalancedDiet -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#BalancedDiet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diet"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#DairyProduct -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#DairyProduct">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diabetes -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diabetes">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#HealthCondition"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diet -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diet"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Fruit -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Fruit">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#HealthCondition -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#HealthCondition"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Hypertension -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Hypertension">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#HealthCondition"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowFatDiet -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowFatDiet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diet"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowSugarDiet -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowSugarDiet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diet"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Meat -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Meat">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Nutrient -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Nutrient"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Obesity -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Obesity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#HealthCondition"/>
+    </Class>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Recommendation -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Recommendation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Vegetable -->
+
+    <Class rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Vegetable">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Food"/>
+    </Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/ont.owl#Banana -->
+
+    <NamedIndividual rdf:about="http://www.co-ode.org/ontologies/ont.owl#Banana">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Fruit"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/ont.owl#Orange -->
+
+    <NamedIndividual rdf:about="http://www.co-ode.org/ontologies/ont.owl#Orange">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Fruit"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/ont.owl#ala -->
+
+    <NamedIndividual rdf:about="http://www.co-ode.org/ontologies/ont.owl#ala">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+        <ns:followsDiet rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowSugarDiet"/>
+        <ns:hasHealthCondition rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Hypertension"/>
+        <ns:hasAge rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25</ns:hasAge>
+        <ns:hasBMI rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27</ns:hasBMI>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Apple -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Apple">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Fruit"/>
+        <ns:containsNutrient rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#VitaminC"/>
+        <ns:hasCalories rdf:datatype="http://www.w3.org/2001/XMLSchema#float">52.0</ns:hasCalories>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#BalancedDiet -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#BalancedDiet">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#BalancedDiet"/>
+        <ns:recommendedFor rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Hypertension"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#ChickenBreast -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#ChickenBreast">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Meat"/>
+        <ns:containsNutrient rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Protein"/>
+        <ns:hasCalories rdf:datatype="http://www.w3.org/2001/XMLSchema#float">165.0</ns:hasCalories>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diabetes -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diabetes"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Hypertension -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Hypertension"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#JohnDoe -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#JohnDoe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Person"/>
+        <ns:followsDiet rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowFatDiet"/>
+        <ns:hasHealthCondition rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Obesity"/>
+        <ns:hasAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</ns:hasAge>
+        <ns:hasBMI rdf:datatype="http://www.w3.org/2001/XMLSchema#float">28.0</ns:hasBMI>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowFatDiet -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowFatDiet">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowFatDiet"/>
+        <ns:recommendedFor rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Obesity"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowSugarDiet -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowSugarDiet">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#LowSugarDiet"/>
+        <ns:recommendedFor rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Diabetes"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Obesity -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Obesity"/>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Protein -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Protein">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Nutrient"/>
+    </NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#VitaminC -->
+
+    <NamedIndividual rdf:about="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#VitaminC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/alaeddine/ontologies/2025/nutrition#Nutrient"/>
+    </NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
